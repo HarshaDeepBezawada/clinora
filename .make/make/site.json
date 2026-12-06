@@ -1,0 +1,10 @@
+{
+  "description": "Presents PDF content in a polished, easy-to-navigate website, helping clients review information clearly and access it through a smooth, submission-ready experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
